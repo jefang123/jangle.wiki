@@ -43,9 +43,11 @@ Welcome to the discord-clone wiki!
 | channel_id | int | not null | 
 | user_id | int | not null |
 
-### bonus
 
-##Categories 
+
+### bonus?
+## Categories 
+
 | column name | data type | details |
 | :--- | :---: | :--- |
 | id | int | p-key | 
