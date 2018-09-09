@@ -10,6 +10,7 @@ Welcome to the discord-clone wiki!
 | password-digest | string | not null | 
 | session-token | string | not null | 
 | server_id | int | not null |
+| image_url | string | |
 * Index on email
 
 ## Servers 
@@ -18,7 +19,6 @@ Welcome to the discord-clone wiki!
 | id | int | p-key | 
 | servername | string | not-null |
 | creator_id | int | not-null |
-
 
 ## Server/User joins table 
 | column name | data type | details |
@@ -34,6 +34,9 @@ Welcome to the discord-clone wiki!
 | id | int | p-key | 
 | channelname| string | not null |
 | server_id| int | f-key, not null |
+
+Private Messaging will take place on 'HOME' server
+Channels will be name of PM'ed user
 
 ## Message
 | column name | data type | details |
