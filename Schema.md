@@ -9,7 +9,6 @@ Welcome to the discord-clone wiki!
 | email | string | not null, unique |
 | password-digest | string | not null | 
 | session-token | string | not null | 
-| server_id | int | not null |
 | image_url | string | |
 * Index on email
 
