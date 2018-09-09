@@ -5,7 +5,7 @@
 
 ## Component Routes
 * "/"
-  * Home (depends on current user)
+  * HomeServer (depends on current user)
 * "/login"
   * SessionForm
 * "home"
