@@ -51,15 +51,11 @@
     users: {
       1: {
         id: 1,
-        username: "dancingRed",
-        joinedServers: [1, 55 , 332],
-        authoredMessages: [2,3,8]
+        username: "dancingRed"
       },
       3: {
         id: 3,
-        username: "SkyHigh",
-        joinedServers: [1, 4, 23],
-        authoredMessages: [1,4,5]
+        username: "SkyHigh"
       }
     }
   },
